@@ -20,7 +20,7 @@
     @foreach ($comentarios as $comentario)
         <article>
             <strong>{{ $comentario['autor'] }}</strong>
-            <p>{!! $comentario['texto'] !!}</p>
+            <p>{{ $comentario['texto'] }}</p>
         </article>
     @endforeach
 

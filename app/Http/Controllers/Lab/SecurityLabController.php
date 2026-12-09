@@ -3,17 +3,17 @@
 namespace App\Http\Controllers\Lab;
 
 use App\Http\Controllers\Controller;
+use App\Models\Oportunidad;
 use App\Models\Postulacion;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\DB;
 
 /**
- * Laboratorio de seguridad: version vulnerable.
+ * Laboratorio de seguridad: version corregida.
  *
- * Cada accion reproduce un fallo comun de forma deliberada. El codigo vive
- * solo en la rama security/lab-vulnerable y las rutas se desactivan fuera
- * de local/testing.
+ * Las mismas acciones de la rama vulnerable aplican aqui el control que
+ * falta: propiedad del recurso, consultas parametrizadas, escape de salida
+ * y una lista blanca de campos.
  */
 class SecurityLabController extends Controller
 {
@@ -30,9 +30,17 @@ class SecurityLabController extends Controller
         return view('lab.index');
     }
 
-    /** IDOR: devuelve la postulacion que pida el cliente, sin mirar de quien es. */
-    public function verPostulacion(Postulacion $postulacion): JsonResponse
+    /** La ONG solo ve postulaciones de sus propias oportunidades. */
+    public function verPostulacion(Request $request, Postulacion $postulacion): JsonResponse
     {
+        $organizacion = $request->user()->organizacion;
+
+        abort_unless(
+            $organizacion !== null
+            && $postulacion->oportunidad?->organizacion_id === $organizacion->id,
+            403,
+        );
+
         $postulacion->load(['user', 'oportunidad']);
 
         return response()->json([
@@ -44,14 +52,14 @@ class SecurityLabController extends Controller
         ]);
     }
 
-    /** SQLi: el parametro se concatena en la consulta. */
+    /** El valor viaja como binding, nunca dentro del texto de la consulta. */
     public function buscar(Request $request): JsonResponse
     {
         $termino = (string) $request->query('q', '');
 
-        $filas = DB::select(
-            "SELECT id, titulo, causa FROM oportunidades WHERE titulo LIKE '%{$termino}%' AND estado = 'publicada'"
-        );
+        $filas = Oportunidad::publicadas()
+            ->where('titulo', 'like', "%{$termino}%")
+            ->get(['id', 'titulo', 'causa']);
 
         return response()->json([
             'termino' => $termino,
@@ -59,7 +67,6 @@ class SecurityLabController extends Controller
         ]);
     }
 
-    /** XSS: los comentarios se guardan y se imprimen sin escapar. */
     public function comentarios(Request $request)
     {
         return view('lab.comentarios', [
@@ -84,11 +91,17 @@ class SecurityLabController extends Controller
         return redirect()->route('lab.comentarios');
     }
 
-    /** Mass assignment: el cuerpo de la peticion se pasa entero al modelo. */
+    /** Solo se actualizan los campos del perfil que el formulario declara. */
     public function actualizarPerfil(Request $request): JsonResponse
     {
+        $datos = $request->validate([
+            'name' => ['required', 'string', 'max:255'],
+            'phone' => ['nullable', 'string', 'regex:/^9\d{8}$/'],
+            'city' => ['nullable', 'string', 'max:100'],
+        ]);
+
         $user = $request->user();
-        $user->update($request->all());
+        $user->fill($datos)->save();
 
         return response()->json([
             'ok' => true,

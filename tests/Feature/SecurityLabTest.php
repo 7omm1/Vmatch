@@ -10,8 +10,8 @@ use Illuminate\Foundation\Testing\RefreshDatabase;
 use Tests\TestCase;
 
 /**
- * Pruebas de explotacion del laboratorio. En esta rama esperan que el fallo
- * funcione; en la rama corregida las mismas pruebas comprueban el bloqueo.
+ * Pruebas de regresion del laboratorio. Cada una reproduce el ataque de la
+ * rama vulnerable y comprueba que la version corregida lo bloquea.
  */
 class SecurityLabTest extends TestCase
 {
@@ -24,17 +24,11 @@ class SecurityLabTest extends TestCase
         config(['security_lab.enabled' => true]);
     }
 
-    public function test_idor_permite_leer_la_postulacion_de_otra_ong(): void
+    public function test_idor_bloquea_la_postulacion_de_otra_ong(): void
     {
-        $voluntario = User::factory()->create([
-            'role' => 'voluntario',
-            'dni' => '12345678',
-            'phone' => '987654321',
-        ]);
-
+        $voluntario = User::factory()->create(['role' => 'voluntario']);
         $duena = User::factory()->create(['role' => 'organizacion']);
         $organizacion = Organizacion::factory()->create(['user_id' => $duena->id]);
-
         $intrusa = User::factory()->create(['role' => 'organizacion']);
         Organizacion::factory()->create(['user_id' => $intrusa->id]);
 
@@ -43,17 +37,32 @@ class SecurityLabTest extends TestCase
             'user_id' => $voluntario->id,
             'oportunidad_id' => $oportunidad->id,
             'estado' => 'en revision',
-            'nota_interna' => 'Dato interno de la ONG.',
         ]);
 
         $this->actingAs($intrusa)
             ->getJson("/lab/seguridad/postulaciones/{$postulacion->id}")
-            ->assertOk()
-            ->assertJsonPath('voluntario.email', $voluntario->email)
-            ->assertJsonPath('nota_interna', 'Dato interno de la ONG.');
+            ->assertForbidden();
     }
 
-    public function test_sqli_permite_saltarse_el_filtro_de_titulo(): void
+    public function test_la_ong_duena_sigue_viendo_su_postulacion(): void
+    {
+        $voluntario = User::factory()->create(['role' => 'voluntario']);
+        $duena = User::factory()->create(['role' => 'organizacion']);
+        $organizacion = Organizacion::factory()->create(['user_id' => $duena->id]);
+        $oportunidad = Oportunidad::factory()->create(['organizacion_id' => $organizacion->id]);
+        $postulacion = Postulacion::create([
+            'user_id' => $voluntario->id,
+            'oportunidad_id' => $oportunidad->id,
+            'estado' => 'en revision',
+        ]);
+
+        $this->actingAs($duena)
+            ->getJson("/lab/seguridad/postulaciones/{$postulacion->id}")
+            ->assertOk()
+            ->assertJsonPath('id', $postulacion->id);
+    }
+
+    public function test_sqli_no_permite_saltarse_el_filtro_de_titulo(): void
     {
         Oportunidad::factory()->create(['titulo' => 'Taller de huertos']);
         Oportunidad::factory()->create(['titulo' => 'Apoyo escolar']);
@@ -61,10 +70,10 @@ class SecurityLabTest extends TestCase
         $this->actingAs(User::factory()->create())
             ->getJson('/lab/seguridad/buscar?q='.urlencode("' OR 1=1 --"))
             ->assertOk()
-            ->assertJsonCount(2, 'resultados');
+            ->assertJsonCount(0, 'resultados');
     }
 
-    public function test_xss_almacenado_se_ejecuta_al_renderizar_el_comentario(): void
+    public function test_xss_se_escapa_al_renderizar_el_comentario(): void
     {
         $user = User::factory()->create();
         $payload = '<script>alert("xss")</script>';
@@ -76,22 +85,23 @@ class SecurityLabTest extends TestCase
         $this->actingAs($user)
             ->get(route('lab.comentarios'))
             ->assertOk()
-            ->assertSee($payload, false);
+            ->assertDontSee($payload, false)
+            ->assertSee(e($payload), false);
     }
 
-    public function test_mass_assignment_permite_escalar_a_admin(): void
+    public function test_mass_assignment_no_cambia_el_rol(): void
     {
         $user = User::factory()->create(['role' => 'voluntario']);
 
         $this->actingAs($user)
             ->postJson(route('lab.perfil'), [
-                'name' => 'Cuenta comprometida',
+                'name' => 'Cuenta segura',
                 'role' => 'admin',
             ])
             ->assertOk()
-            ->assertJsonPath('usuario.role', 'admin');
+            ->assertJsonPath('usuario.role', 'voluntario');
 
-        $this->assertSame('admin', $user->fresh()->role);
+        $this->assertSame('voluntario', $user->fresh()->role);
     }
 
     public function test_las_rutas_responden_404_si_el_laboratorio_esta_apagado(): void
