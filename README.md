@@ -78,6 +78,7 @@ Para alojar la demo, usa una base de datos exclusiva con datos ficticios. Config
 | `app/Services/` | Asistente, herramientas MCP e integraciones. |
 | `config/` y `routes/` | Configuración de Laravel y rutas web y API. |
 | `database/` | Migraciones, factories y seeders. |
+| `docs/security/` | Modelo de amenazas, checklist ASVS, OWASP Top 10 y write-ups del laboratorio. |
 | `resources/views/` y `lang/es/` | Plantillas Blade y mensajes en español. |
 | `public/` | Punto de entrada, CSS y JavaScript. |
 | `tests/` | Pruebas unitarias y de funcionalidad. |
@@ -92,6 +93,17 @@ Para alojar la demo, usa una base de datos exclusiva con datos ficticios. Config
 - Secretos mediante variables de entorno y trazas del asistente sin contenido de mensajes con la configuración de ejemplo.
 
 Para comunicar un problema de seguridad, consulta [SECURITY.md](SECURITY.md).
+
+### Caso de estudio de seguridad
+
+El trabajo de seguridad está documentado y versionado en [`docs/security/`](docs/security/README.md):
+
+- [Modelo de amenazas STRIDE](docs/security/threat-model.md) con activos, actores, fronteras y riesgo residual.
+- [Checklist OWASP ASVS](docs/security/asvs-checklist.md) nivel 2, con evidencia y deuda explícita.
+- [Mapa OWASP Top 10](docs/security/owasp-top10.md) y [pipeline DevSecOps](docs/security/devsecops.md) con Semgrep, gitleaks, Trivy y ZAP.
+- [Write-ups del laboratorio](docs/security/writeups/README.md): IDOR, SQL injection, XSS almacenado y mass assignment, con rama vulnerable, explotación, corrección y pruebas de regresión.
+
+Las ramas `security/lab-vulnerable` y `security/lab-fixed` conservan el ciclo completo. El laboratorio solo se habilita en local o en pruebas con `SECURITY_LAB_ENABLED=true`; fuera de ahí responde 404.
 
 ## Pruebas
 

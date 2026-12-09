@@ -18,3 +18,5 @@ Mantén los detalles técnicos en el canal privado mientras se revisa el reporte
 La revisión se centra en el código de la rama principal y en la configuración de la demo oficial una vez publicada. Prueba primero en una instalación local. Evita modificar el despliegue público, interrumpir el servicio o acceder a datos ajenos.
 
 El seguimiento se hará en el reporte privado. Si corresponde publicar un aviso, se coordinará la divulgación una vez disponible la corrección.
+
+El modelo de amenazas, la checklist ASVS y los write-ups públicos están en [`docs/security/`](docs/security/README.md). El laboratorio de las ramas `security/lab-vulnerable` y `security/lab-fixed` reproduce fallos conocidos con datos ficticios; no es un entorno real y no debe habilitarse en producción.
