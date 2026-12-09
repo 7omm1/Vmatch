@@ -1,0 +1,31 @@
+rules:
+  - id: voluntmatch-mass-assignment-request-all
+    languages: [php]
+    severity: ERROR
+    message: >-
+      No pases el cuerpo completo de la peticion a update() o fill().
+      Declara los campos permitidos con validate().
+    metadata:
+      category: security
+      cwe: "CWE-915: Mass Assignment"
+      owasp: "A01:2021 Broken Access Control"
+    patterns:
+      - pattern-either:
+          - pattern: $MODEL->update($REQUEST->all())
+          - pattern: $MODEL->fill($REQUEST->all())
+
+  - id: voluntmatch-sql-string-interpolation
+    languages: [php]
+    severity: ERROR
+    message: >-
+      La consulta parece construida con interpolacion. Usa bindings o
+      Eloquent en lugar de concatenar entrada en DB::select.
+    metadata:
+      category: security
+      cwe: "CWE-89: SQL Injection"
+      owasp: "A03:2021 Injection"
+    patterns:
+      - pattern: DB::select($QUERY, ...)
+      - metavariable-regex:
+          metavariable: $QUERY
+          regex: '.*\$.*'
