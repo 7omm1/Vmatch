@@ -14,8 +14,8 @@ producción.
 
 Comparativas en GitHub:
 
-- [Vulnerable vs. corregida](https://github.com/7omm1/Vmatch/compare/security/lab-vulnerable..security/lab-fixed)
-- [Main vs. vulnerable](https://github.com/7omm1/Vmatch/compare/main..security/lab-vulnerable)
+- [Vulnerable vs. corregida](https://github.com/7omm1/Vmatch/compare/security/lab-vulnerable...security/lab-fixed)
+- [Main vs. vulnerable](https://github.com/7omm1/Vmatch/compare/main...security/lab-vulnerable)
 
 ## Montar el laboratorio
 
