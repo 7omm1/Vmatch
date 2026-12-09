@@ -18,6 +18,7 @@ use App\Http\Controllers\CalendarFileController;
 use App\Http\Controllers\ChatbotController;
 use App\Http\Controllers\DirectorioOngController;
 use App\Http\Controllers\HomeController;
+use App\Http\Controllers\Lab\SecurityLabController;
 use App\Http\Controllers\NotificacionController;
 use App\Http\Controllers\OportunidadController;
 use App\Http\Controllers\Panel\OngPanelController;
@@ -88,6 +89,16 @@ Route::middleware('guest')->group(function () {
     Route::post('/registro-voluntario', [AuthController::class, 'registrarVoluntario'])->name('registrar-voluntario');
     Route::post('/registro-organizacion', [AuthController::class, 'registrarOrganizacion'])->name('registrar-organizacion');
     Route::post('/logear', [AuthController::class, 'logear'])->middleware('throttle:login')->name('logear');
+});
+
+// Laboratorio de seguridad: solo local o testing, y apagado por defecto.
+Route::middleware('auth')->prefix('lab/seguridad')->name('lab.')->group(function () {
+    Route::get('/', [SecurityLabController::class, 'index'])->name('index');
+    Route::get('/postulaciones/{postulacion}', [SecurityLabController::class, 'verPostulacion'])->name('postulacion');
+    Route::get('/buscar', [SecurityLabController::class, 'buscar'])->name('buscar');
+    Route::get('/comentarios', [SecurityLabController::class, 'comentarios'])->name('comentarios');
+    Route::post('/comentarios', [SecurityLabController::class, 'guardarComentario'])->name('comentarios.store');
+    Route::post('/perfil', [SecurityLabController::class, 'actualizarPerfil'])->name('perfil');
 });
 
 // Rutas Protegidas (Solo Usuarios Autenticados)
