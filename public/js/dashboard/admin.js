@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Administrador: verificación de ONG y moderación
+ * VMatch — Administrador: verificación de ONG y moderación
  */
 /* ============================================================
    DASHBOARD — verificación / moderación

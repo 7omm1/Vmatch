@@ -6,7 +6,7 @@ use Illuminate\Bus\Queueable;
 use Illuminate\Notifications\Notification;
 
 /**
- * Notificación interna de VoluntMatch. Se guarda en la tabla notifications
+ * Notificación interna de VMatch. Se guarda en la tabla notifications
  * y se muestra en /notificaciones. No usa correo: el correo es un canal
  * aparte y requiere confirmación explícita.
  */

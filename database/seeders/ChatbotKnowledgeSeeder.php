@@ -21,12 +21,12 @@ class ChatbotKnowledgeSeeder extends Seeder
         $documentos = [
             [
                 'slug' => 'como-funciona-voluntmatch',
-                'title' => 'Cómo funciona VoluntMatch',
+                'title' => 'Cómo funciona VMatch',
                 'audiences' => ['public'],
                 'tags' => ['plataforma', 'voluntariado', 'ong', 'funcionamiento', 'inicio'],
-                'source' => 'Guía general de VoluntMatch',
+                'source' => 'Guía general de VMatch',
                 'body' => <<<'TXT'
-VoluntMatch es una plataforma peruana que conecta a estudiantes que quieren aportar su talento con organizaciones sociales que necesitan apoyo para sus proyectos.
+VMatch es una plataforma peruana que conecta a estudiantes que quieren aportar su talento con organizaciones sociales que necesitan apoyo para sus proyectos.
 
 ## El recorrido en tres pasos
 1. La persona crea una cuenta de estudiante o registra su organización.
@@ -37,7 +37,7 @@ VoluntMatch es una plataforma peruana que conecta a estudiantes que quieren apor
 Los estudiantes encuentran retos por causa, habilidad, modalidad y dedicación; pueden guardar un perfil de habilidades, revisar sus matches y seguir sus postulaciones. Las organizaciones publican oportunidades, exploran talento, gestionan candidatos y consultan métricas de impacto.
 
 ## Reglas importantes
-Una persona puede postular una sola vez a cada oportunidad. Todas las postulaciones empiezan en revisión. Ninguna herramienta ni persona externa puede cambiar el estado de una postulación: solo la organización dueña del reto o la administración de VoluntMatch.
+Una persona puede postular una sola vez a cada oportunidad. Todas las postulaciones empiezan en revisión. Ninguna herramienta ni persona externa puede cambiar el estado de una postulación: solo la organización dueña del reto o la administración de VMatch.
 
 Para explorar oportunidades entra en la sección Oportunidades. Para conocer organizaciones verificadas entra en el directorio de ONG.
 TXT,
@@ -47,7 +47,7 @@ TXT,
                 'title' => 'Registro de estudiante voluntario',
                 'audiences' => ['public'],
                 'tags' => ['registro', 'voluntario', 'estudiante', 'cuenta', 'dni', 'celular'],
-                'source' => 'Guía de registro de VoluntMatch',
+                'source' => 'Guía de registro de VMatch',
                 'body' => <<<'TXT'
 Cualquier estudiante puede crear una cuenta gratuita desde la página Registro de voluntario.
 
@@ -72,7 +72,7 @@ TXT,
                 'title' => 'Registro y verificación de organizaciones',
                 'audiences' => ['public'],
                 'tags' => ['registro', 'ong', 'organizacion', 'ruc', 'verificacion', 'sector'],
-                'source' => 'Guía de organizaciones de VoluntMatch',
+                'source' => 'Guía de organizaciones de VMatch',
                 'body' => <<<'TXT'
 Las organizaciones sociales se registran desde la página Registrar ONG. El formulario también se abre en una ventana sobre cualquier página pública.
 
@@ -98,7 +98,7 @@ TXT,
                 'title' => 'Cómo postular y qué significan los estados',
                 'audiences' => ['public'],
                 'tags' => ['postulacion', 'postular', 'estado', 'entrevista', 'aceptado', 'rechazado', 'revision'],
-                'source' => 'Guía de postulaciones de VoluntMatch',
+                'source' => 'Guía de postulaciones de VMatch',
                 'body' => <<<'TXT'
 ## Cómo postularse
 1. Entra a Oportunidades y abre la ficha de un reto.
@@ -170,9 +170,9 @@ TXT,
                 'title' => 'Seguridad de la cuenta y privacidad de datos',
                 'audiences' => ['public'],
                 'tags' => ['seguridad', 'privacidad', 'contraseña', 'datos', 'ley 29733', 'arco', 'cuenta'],
-                'source' => 'Política de privacidad de VoluntMatch',
+                'source' => 'Política de privacidad de VMatch',
                 'body' => <<<'TXT'
-VoluntMatch trata los datos personales conforme a la Ley N.º 29733 de Protección de Datos Personales del Perú.
+VMatch trata los datos personales conforme a la Ley N.º 29733 de Protección de Datos Personales del Perú.
 
 ## Protege tu cuenta
 - No compartas tu contraseña con nadie. El equipo de soporte nunca te la pedirá.
@@ -195,7 +195,7 @@ TXT,
                 'title' => 'Soporte, contacto y tiempos de respuesta',
                 'audiences' => ['public'],
                 'tags' => ['soporte', 'contacto', 'ticket', 'ayuda', 'problema', 'respuesta', 'horario'],
-                'source' => 'Guía de soporte de VoluntMatch',
+                'source' => 'Guía de soporte de VMatch',
                 'body' => <<<'TXT'
 ## Canales de ayuda
 - El asistente virtual responde dudas frecuentes al instante.
@@ -215,12 +215,12 @@ TXT,
                 'title' => 'Qué puede hacer el asistente virtual',
                 'audiences' => ['public'],
                 'tags' => ['asistente', 'chatbot', 'vera', 'ayuda', 'limites', 'capacidades'],
-                'source' => 'Guía del asistente de VoluntMatch',
+                'source' => 'Guía del asistente de VMatch',
                 'body' => <<<'TXT'
-Vera es la asistente virtual de VoluntMatch. Puede explicar cómo registrarte, cómo buscar oportunidades, cómo funciona una postulación, cómo revisar el estado de tu cuenta o de tu organización y cómo abrir un caso de soporte.
+Vera es la asistente virtual de VMatch. Puede explicar cómo registrarte, cómo buscar oportunidades, cómo funciona una postulación, cómo revisar el estado de tu cuenta o de tu organización y cómo abrir un caso de soporte.
 
 ## Lo que sí hace
-- Consulta guías internas de VoluntMatch con recuperación de conocimiento.
+- Consulta guías internas de VMatch con recuperación de conocimiento.
 - Busca oportunidades y organizaciones verificadas.
 - Consulta únicamente los datos de la cuenta que tiene la sesión iniciada.
 - Abre casos de soporte después de pedirte confirmación.
@@ -237,12 +237,12 @@ TXT,
             ],
             [
                 'slug' => 'preguntas-frecuentes',
-                'title' => 'Preguntas frecuentes de VoluntMatch',
+                'title' => 'Preguntas frecuentes de VMatch',
                 'audiences' => ['public'],
                 'tags' => ['faq', 'preguntas', 'frecuentes', 'dudas', 'registro', 'postular', 'ong'],
-                'source' => 'FAQ de VoluntMatch',
+                'source' => 'FAQ de VMatch',
                 'body' => <<<'TXT'
-## ¿VoluntMatch tiene costo?
+## ¿VMatch tiene costo?
 Crear una cuenta de estudiante y postularse a oportunidades es gratuito. Las organizaciones también pueden registrarse y publicar sus retos.
 
 ## ¿Puedo postular a varias oportunidades?
@@ -268,7 +268,7 @@ TXT,
                 'tags' => ['admin', 'administracion', 'moderacion', 'verificacion', 'soporte', 'auditoria'],
                 'source' => 'Guía interna de administración',
                 'body' => <<<'TXT'
-El panel de administración centraliza la operación de VoluntMatch. Sus módulos son: dashboard maestro, usuarios, verificación de ONG, curaduría de oportunidades, reportes de moderación, mesa de soporte, anuncios, analíticas, configuración, auditoría y observabilidad del asistente.
+El panel de administración centraliza la operación de VMatch. Sus módulos son: dashboard maestro, usuarios, verificación de ONG, curaduría de oportunidades, reportes de moderación, mesa de soporte, anuncios, analíticas, configuración, auditoría y observabilidad del asistente.
 
 ## Acciones sensibles
 Suspender cuentas, cambiar roles, verificar ONG, resolver reportes y responder tickets son acciones auditadas. Cada cambio queda registrado en audit_logs con administrador, entidad, detalle e IP.
@@ -285,9 +285,9 @@ TXT,
                 'title' => 'Cómo se calcula la afinidad y los matches',
                 'audiences' => ['public'],
                 'tags' => ['match', 'afinidad', 'recomendacion', 'habilidades', 'algoritmo'],
-                'source' => 'Guía de matching de VoluntMatch',
+                'source' => 'Guía de matching de VMatch',
                 'body' => <<<'TXT'
-VoluntMatch sugiere oportunidades a partir de la relación entre el perfil del estudiante y las características del reto.
+VMatch sugiere oportunidades a partir de la relación entre el perfil del estudiante y las características del reto.
 
 ## Señales que se consideran
 - Causas de interés declaradas en el perfil.
@@ -308,7 +308,7 @@ TXT,
                 'title' => 'Enviar correos y agendar reuniones desde el asistente',
                 'audiences' => ['public', 'voluntario', 'organizacion', 'admin'],
                 'tags' => ['correo', 'email', 'calendario', 'reunion', 'entrevista', 'invitacion', 'ics'],
-                'source' => 'Guía de integraciones de VoluntMatch',
+                'source' => 'Guía de integraciones de VMatch',
                 'body' => <<<'TXT'
 El asistente puede enviar un correo y agendar una reunión, siempre con la confirmación de la persona y dentro de los permisos de su cuenta.
 

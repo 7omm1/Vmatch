@@ -1,8 +1,8 @@
-# VoluntMatch-Cusco
+# VMatch-Cusco
 
-VoluntMatch-Cusco conecta a estudiantes que quieren hacer voluntariado con organizaciones que buscan ayuda para sus proyectos. Las ONG publican oportunidades y revisan candidaturas. Los voluntarios exploran el catálogo, postulan y siguen sus postulaciones desde su panel.
+VMatch-Cusco conecta a estudiantes que quieren hacer voluntariado con organizaciones que buscan ayuda para sus proyectos. Las ONG publican oportunidades y revisan candidaturas. Los voluntarios exploran el catálogo, postulan y siguen sus postulaciones desde su panel.
 
-> Propuesta personal de rediseño de VoluntMatch, desarrollada desde cero. El proyecto original fue un trabajo grupal universitario.
+> Propuesta personal de rediseño de VMatch, desarrollada desde cero. El proyecto original fue un trabajo grupal universitario.
 
 ## Funcionalidades
 
@@ -220,7 +220,7 @@ Ejemplo de configuración en un cliente MCP:
 }
 ```
 
-> Para conectar el asistente **hacia** servidores MCP de terceros (Gmail, HubSpot, Google Calendar, Zendesk…) se usa `CHATBOT_MCP_SERVERS` con allowlist por servidor. La API y el servidor MCP de VoluntMatch son la dirección inversa: otros agentes consumen nuestras herramientas.
+> Para conectar el asistente **hacia** servidores MCP de terceros (Gmail, HubSpot, Google Calendar, Zendesk…) se usa `CHATBOT_MCP_SERVERS` con allowlist por servidor. La API y el servidor MCP de VMatch son la dirección inversa: otros agentes consumen nuestras herramientas.
 
 
 ### Endpoints del asistente

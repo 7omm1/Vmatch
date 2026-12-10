@@ -43,7 +43,7 @@ class CalendarHttpDriver implements IntegrationDriver
             $fin = $inicio->copy()->addMinutes(max(5, (int) ($payload['duration_minutes'] ?? 60)));
 
             $body = [
-                'summary' => (string) ($payload['title'] ?? 'Evento VoluntMatch'),
+                'summary' => (string) ($payload['title'] ?? 'Evento VMatch'),
                 'description' => (string) ($payload['description'] ?? ''),
                 'start' => $inicio->toIso8601String(),
                 'end' => $fin->toIso8601String(),

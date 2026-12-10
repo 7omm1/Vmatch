@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Métricas de la ONG: rango de fechas, exportación y evaluación
+ * VMatch — Métricas de la ONG: rango de fechas, exportación y evaluación
  */
 /* ============================================================
    DASHBOARD ONG — métricas: rango de fechas, exportación y evaluación
@@ -88,7 +88,7 @@ if (impactPanel) {
     const buildImpactCsv = (range) => {
         const data = IMPACT_RANGES[range];
         const rows = [
-            ['Reporte de impacto', 'VoluntMatch'],
+            ['Reporte de impacto', 'VMatch'],
             ['Rango', data.label],
             ['Horas de voluntariado', data.hours],
             ['Ahorro estimado', data.savings],

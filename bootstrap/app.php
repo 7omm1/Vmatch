@@ -28,6 +28,9 @@ return Application::configure(basePath: dirname(__DIR__))
             EnsureDemoMode::class,
         ]);
         $middleware->api(prepend: [EnsureDemoMode::class]);
+
+        // Railway termina TLS en su proxy y reenvía X-Forwarded-Proto.
+        $middleware->trustProxies(at: '*');
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(

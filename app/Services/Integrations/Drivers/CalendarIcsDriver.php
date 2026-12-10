@@ -34,7 +34,7 @@ class CalendarIcsDriver implements IntegrationDriver
 
     public function deliver(string $action, array $payload, array $context = []): array
     {
-        $title = trim((string) ($payload['title'] ?? 'Evento VoluntMatch'));
+        $title = trim((string) ($payload['title'] ?? 'Evento VMatch'));
         $start = $payload['start'] ?? null;
 
         if ($title === '' || ! $start) {
@@ -55,7 +55,7 @@ class CalendarIcsDriver implements IntegrationDriver
             $lines = [
                 'BEGIN:VCALENDAR',
                 'VERSION:2.0',
-                'PRODID:-//VoluntMatch//Asistente//ES',
+                'PRODID:-//VMatch//Asistente//ES',
                 'CALSCALE:GREGORIAN',
                 'METHOD:REQUEST',
                 'BEGIN:VEVENT',
@@ -65,7 +65,7 @@ class CalendarIcsDriver implements IntegrationDriver
                 'DTEND:'.$fin->copy()->utc()->format('Ymd\THis\Z'),
                 'SUMMARY:'.$this->escape($title),
                 'DESCRIPTION:'.$this->escape($description),
-                'ORGANIZER;CN=VoluntMatch:mailto:'.$organizer,
+                'ORGANIZER;CN=VMatch:mailto:'.$organizer,
             ];
 
             if (filter_var($attendee, FILTER_VALIDATE_EMAIL)) {

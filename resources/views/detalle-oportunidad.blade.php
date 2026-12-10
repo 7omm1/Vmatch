@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', $op['title'] . ' — VoluntMatch')
+@section('title', $op['title'] . ' — VMatch')
 
 @php
     $razones = array_values($op['porque'] ?? []);
@@ -214,7 +214,7 @@
                         <span class="ficha-org-avatar">{{ mb_substr($op['org'] ?? 'V', 0, 1) }}</span>
                         <div>
                             <b>{{ $op['org'] }}</b>
-                            <small>Organización verificada por VoluntMatch</small>
+                            <small>Organización verificada por VMatch</small>
                         </div>
                     </div>
                 </aside>

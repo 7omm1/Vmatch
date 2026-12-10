@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Soporte — VoluntMatch')
+@section('title', 'Soporte — VMatch')
 @section('panel-seccion', 'SOPORTE')
 @section('panel-titulo', 'Mesa de ayuda.')
 

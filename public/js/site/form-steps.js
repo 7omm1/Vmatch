@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Formularios por pasos
+ * VMatch — Formularios por pasos
  *
  * Cualquier <form data-form-steps> con secciones [data-step] se divide en
  * pasos. Los botones [data-step-next] y [data-step-prev] navegan y los

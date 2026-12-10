@@ -31,7 +31,7 @@ class PanelAdminTest extends TestCase
         $reporte = Reporte::create(['motivo' => 'Perfil falso', 'estado' => 'pendiente']);
         $ticket = Ticket::create(['asunto' => 'Error', 'mensaje' => 'No puedo entrar']);
 
-        $this->actingAs($admin)->get('/dashboard-admin')->assertOk()->assertSee('El pulso de VoluntMatch');
+        $this->actingAs($admin)->get('/dashboard-admin')->assertOk()->assertSee('El pulso de VMatch');
         $this->get('/admin/usuarios')->assertOk()->assertSee('Cuentas registradas');
         $this->get('/admin/usuarios/'.$voluntario->id)->assertOk()->assertSee($voluntario->email);
         $this->get('/admin/organizaciones')->assertOk()->assertSee($organizacion->nombre);

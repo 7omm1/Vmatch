@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Navegación entre secciones del panel
+ * VMatch — Navegación entre secciones del panel
  */
 /* ============================================================
    DASHBOARD — navegación entre secciones

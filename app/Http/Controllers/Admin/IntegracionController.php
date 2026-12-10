@@ -124,11 +124,11 @@ class IntegracionController extends Controller
                 $admin,
                 (string) $admin->email,
                 'Prueba de integración de correo',
-                "Este es un correo de prueba enviado desde el panel de integraciones de VoluntMatch.\n\nSi lo recibes, el canal de correo está operativo."
+                "Este es un correo de prueba enviado desde el panel de integraciones de VMatch.\n\nSi lo recibes, el canal de correo está operativo."
             ),
             'calendar' => $gateway->createCalendarEvent($admin, [
                 'title' => 'Prueba de integración de calendario',
-                'description' => 'Evento creado desde el panel de integraciones de VoluntMatch.',
+                'description' => 'Evento creado desde el panel de integraciones de VMatch.',
                 'start' => Carbon::now((string) config('integrations.calendar.timezone', 'America/Lima'))->addDay()->setTime(10, 0)->toIso8601String(),
                 'duration_minutes' => 30,
             ]),

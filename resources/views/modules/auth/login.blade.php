@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Iniciar sesión — VoluntMatch')
+@section('title', 'Iniciar sesión — VMatch')
 
 @section('content')
     <div class="page-panel">
@@ -59,7 +59,7 @@
                         <input type="password" name="password" required placeholder="Tu contraseña" />
                     </label>
                     <button class="jelly-button wide" type="submit">
-                        Entrar a VoluntMatch <x-icon name="arrow" />
+                        Entrar a VMatch <x-icon name="arrow" />
                     </button>
                 </form>
 

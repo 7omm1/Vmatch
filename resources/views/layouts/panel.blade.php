@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Mi espacio — VoluntMatch')
+@section('title', 'Mi espacio — VMatch')
 
 @php
     $esOng = auth()->user()->role === 'organizacion';
@@ -8,7 +8,7 @@
     $zona = $esOng ? 'PANEL ONG' : 'ESPACIO VOLUNTMATCH';
     $rolLegible = $esOng
         ? (($organizacion->verificada ?? false) ? 'ONG verificada' : 'ONG pendiente de verificación')
-        : 'Estudiante · VoluntMatch';
+        : 'Estudiante · VMatch';
     $alertas = $noLeidos ?? 0;
 @endphp
 

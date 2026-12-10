@@ -18,7 +18,7 @@
     data-role="{{ $rolAsistente ?? 'public' }}">
 
     <button class="vm-assistant-toggle" type="button" data-chatbot-toggle
-        aria-label="Abrir asistente de VoluntMatch" aria-expanded="false" aria-controls="vm-assistant-panel">
+        aria-label="Abrir asistente de VMatch" aria-expanded="false" aria-controls="vm-assistant-panel">
         <span class="vm-assistant-toggle-open"><x-icon name="chat" :size="22" /></span>
         <span class="vm-assistant-toggle-close"><x-icon name="close" :size="20" /></span>
         <span class="vm-assistant-dot" aria-hidden="true"></span>
@@ -30,7 +30,7 @@
             <div class="vm-assistant-identity">
                 <span class="vm-assistant-avatar" aria-hidden="true">V</span>
                 <div>
-                    <b id="vm-assistant-title">Vera · Asistente VoluntMatch</b>
+                    <b id="vm-assistant-title">Vera · Asistente VMatch</b>
                     <small><i aria-hidden="true"></i> En línea · respuestas con IA</small>
                 </div>
             </div>

@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Ficha de '.$usuario->name.' — VoluntMatch')
+@section('title', 'Ficha de '.$usuario->name.' — VMatch')
 @section('panel-seccion', 'USUARIOS')
 @section('panel-titulo', $usuario->name)
 

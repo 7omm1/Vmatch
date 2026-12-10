@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Analíticas — VoluntMatch')
+@section('title', 'Analíticas — VMatch')
 @section('panel-seccion', 'ANALÍTICAS')
 @section('panel-titulo', 'Qué está pasando en el ecosistema.')
 

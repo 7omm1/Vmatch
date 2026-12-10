@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Administración — VoluntMatch')
+@section('title', 'Administración — VMatch')
 
 @php
     $admin = auth()->user();
@@ -32,7 +32,7 @@
                 <span>{{ $iniciales ?: 'AD' }}</span>
                 <div>
                     <b>{{ $admin->name }}</b>
-                    <small>Administración · VoluntMatch</small>
+                    <small>Administración · VMatch</small>
                 </div>
             </div>
             <nav>
@@ -100,13 +100,13 @@
             <div class="dashboard-top">
                 <div>
                     <p>CENTRO DE CONTROL · @yield('panel-seccion', 'RESUMEN')</p>
-                    <h2>@yield('panel-titulo', 'El pulso de VoluntMatch.')</h2>
+                    <h2>@yield('panel-titulo', 'El pulso de VMatch.')</h2>
                 </div>
                 <div class="dashboard-top-actions">
                     <form class="admin-search" method="GET" action="{{ route('admin.buscar') }}" role="search">
                         <x-icon name="users" :size="16" />
                         <input type="search" name="q" value="{{ request('q') }}"
-                            placeholder="Buscar en VoluntMatch" aria-label="Buscar usuarios, ONG y oportunidades">
+                            placeholder="Buscar en VMatch" aria-label="Buscar usuarios, ONG y oportunidades">
                     </form>
                     <button class="dash-theme-button" type="button" data-theme-toggle
                         aria-label="Alternar modo oscuro">

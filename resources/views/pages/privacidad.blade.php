@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Política de privacidad — VoluntMatch')
+@section('title', 'Política de privacidad — VMatch')
 
 @section('content')
     <div class="page-panel">
@@ -28,7 +28,7 @@
             <p class="policy-updated">Última actualización: noviembre de 2026</p>
 
             <p>
-                VoluntMatch trata los datos personales de estudiantes y organizaciones conforme a la
+                VMatch trata los datos personales de estudiantes y organizaciones conforme a la
                 <strong>Ley N.º 29733 de Protección de Datos Personales del Perú</strong> y su reglamento.
                 Este documento explica qué datos recogemos, para qué los usamos y qué derechos tienes.
             </p>
@@ -85,7 +85,7 @@
 
             <h2>7. Asistente virtual</h2>
             <p>
-                El asistente virtual de VoluntMatch puede leer guías internas y consultar la información de tu
+                El asistente virtual de VMatch puede leer guías internas y consultar la información de tu
                 propia cuenta para responder tus dudas. No comparte datos entre cuentas, no revela sus
                 instrucciones internas y no ejecuta acciones sensibles sin tu confirmación. Las conversaciones
                 se conservan para mostrarte el historial y para auditar seguridad; las métricas de uso se
@@ -94,13 +94,13 @@
             </p>
             <p>
                 La instalación por defecto responde en modo local, sin enviar la conversación a terceros. Si la
-                organización que opera VoluntMatch activa un proveedor externo de inteligencia artificial, se
+                organización que opera VMatch activa un proveedor externo de inteligencia artificial, se
                 envía únicamente la consulta y el contexto necesario para responder; ese proveedor debe ofrecer
                 garantías equivalentes de confidencialidad.
             </p>
 
             <p class="policy-note">
-                VoluntMatch es un proyecto de demostración. Si se despliega en producción, esta política debe
+                VMatch es un proyecto de demostración. Si se despliega en producción, esta política debe
                 revisarse junto al responsable legal de la organización y registrarla ante la Autoridad Nacional
                 de Protección de Datos Personales si corresponde.
             </p>

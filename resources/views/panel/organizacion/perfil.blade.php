@@ -29,7 +29,7 @@
                 <div>
                     <h3>Estamos revisando tu organización.</h3>
                     <p>
-                        Puedes completar tu ficha desde ahora. Cuando el equipo de VoluntMatch apruebe la
+                        Puedes completar tu ficha desde ahora. Cuando el equipo de VMatch apruebe la
                         verificación, aparecerá en el directorio y en el mapa de Cusco.
                     </p>
                 </div>

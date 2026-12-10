@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Animación de aparición al hacer scroll
+ * VMatch — Animación de aparición al hacer scroll
  */
 /* ============================================================
    ANIMACIÓN DE APARICIÓN (reveal)

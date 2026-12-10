@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Auditoría — VoluntMatch')
+@section('title', 'Auditoría — VMatch')
 @section('panel-seccion', 'AUDITORÍA')
 @section('panel-titulo', 'Bitácora de acciones.')
 

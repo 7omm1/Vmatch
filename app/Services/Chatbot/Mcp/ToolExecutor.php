@@ -45,7 +45,7 @@ class ToolExecutor
                 return [
                     'ok' => false,
                     'denied' => true,
-                    'summary' => 'Para consultar datos de tu cuenta necesitas iniciar sesión en VoluntMatch. El asistente nunca muestra información de otras cuentas.',
+                    'summary' => 'Para consultar datos de tu cuenta necesitas iniciar sesión en VMatch. El asistente nunca muestra información de otras cuentas.',
                     'links' => [
                         ['label' => 'Iniciar sesión', 'url' => route('login')],
                         ['label' => 'Crear cuenta', 'url' => route('registro-voluntario')],
@@ -68,7 +68,7 @@ class ToolExecutor
             return [
                 'ok' => false,
                 'denied' => true,
-                'summary' => 'Para hacer eso necesitas iniciar sesión en VoluntMatch. Puedes hacerlo con tu cuenta de estudiante u organización.',
+                'summary' => 'Para hacer eso necesitas iniciar sesión en VMatch. Puedes hacerlo con tu cuenta de estudiante u organización.',
                 'links' => [
                     ['label' => 'Iniciar sesión', 'url' => route('login')],
                     ['label' => 'Crear cuenta', 'url' => route('registro-voluntario')],
@@ -269,7 +269,7 @@ class ToolExecutor
 
         if (array_key_exists('titulo', $args) && array_key_exists('email', $args) && ! array_key_exists('asunto', $args)) {
             return sprintf(
-                'Voy a enviar el aviso «%s» a %s en su bandeja de VoluntMatch.',
+                'Voy a enviar el aviso «%s» a %s en su bandeja de VMatch.',
                 Str::limit((string) $args['titulo'], 120, '…'),
                 (string) $args['email']
             );

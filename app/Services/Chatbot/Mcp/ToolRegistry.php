@@ -155,7 +155,7 @@ class ToolRegistry
             ],
             'resumen_plataforma' => [
                 'server' => 'local',
-                'description' => 'Devuelve cifras públicas agregadas de VoluntMatch: oportunidades, ONG, voluntarios y postulaciones.',
+                'description' => 'Devuelve cifras públicas agregadas de VMatch: oportunidades, ONG, voluntarios y postulaciones.',
                 'audiences' => $public,
                 'requires_auth' => false,
                 'read_only' => true,

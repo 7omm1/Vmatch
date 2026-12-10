@@ -250,7 +250,7 @@ class ChatbotTest extends TestCase
             ->assertOk()
             ->assertSee('data-chatbot', false)
             ->assertSee('data-chatbot-panel', false)
-            ->assertSee('Vera · Asistente VoluntMatch');
+            ->assertSee('Vera · Asistente VMatch');
     }
 
     public function test_el_administrador_accede_a_la_observabilidad_del_asistente(): void

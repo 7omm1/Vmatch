@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Slider del hero
+ * VMatch — Slider del hero
  */
 /* ============================================================
    HERO SLIDER

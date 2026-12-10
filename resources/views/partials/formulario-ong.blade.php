@@ -190,7 +190,7 @@
         <label class="check-row check-terms">
             <input type="checkbox" name="terms" value="1" required @checked($valor('terms')) />
             <span>Acepto los <a href="{{ route('privacidad') }}">términos y la política de privacidad</a> de
-                VoluntMatch.</span>
+                VMatch.</span>
         </label>
         @error('terms', 'ong')
             <span class="field-error">{{ $message }}</span>

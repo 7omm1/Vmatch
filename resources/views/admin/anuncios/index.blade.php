@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Anuncios — VoluntMatch')
+@section('title', 'Anuncios — VMatch')
 @section('panel-seccion', 'COMUNICACIÓN')
 @section('panel-titulo', 'Anuncios para la comunidad.')
 

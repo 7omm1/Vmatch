@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Panel del voluntario: baraja de matches, mapa de
+ * VMatch — Panel del voluntario: baraja de matches, mapa de
  * fortalezas en vivo, postulaciones y ventana de perfil.
  *
  * Todo se inicializa desde initVoluntarioPanels() para que la

@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Skills Passport — VoluntMatch')
+@section('title', 'Skills Passport — VMatch')
 @section('panel-section', 'SKILLS PASSPORT')
 @section('panel-heading', 'Tu mapa de fortalezas.')
 

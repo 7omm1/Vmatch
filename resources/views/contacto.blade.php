@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Contacto — VoluntMatch')
+@section('title', 'Contacto — VMatch')
 
 @section('main')
     <div class="contact-layout">

@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Postulaciones — VoluntMatch')
+@section('title', 'Postulaciones — VMatch')
 @section('panel-section', 'POSTULACIONES')
 @section('panel-heading', 'Tus postulaciones, en un solo lugar.')
 

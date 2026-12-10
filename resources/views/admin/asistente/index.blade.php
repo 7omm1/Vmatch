@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Asistente — VoluntMatch')
+@section('title', 'Asistente — VMatch')
 @section('panel-seccion', 'ASISTENTE')
 @section('panel-titulo', 'Salud, seguridad y uso del asistente.')
 

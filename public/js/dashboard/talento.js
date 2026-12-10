@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Buscador de talento: filtros y favoritos
+ * VMatch — Buscador de talento: filtros y favoritos
  */
 /* ============================================================
    DASHBOARD — buscador, filtros y favoritos de talento

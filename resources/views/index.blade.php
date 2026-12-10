@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'VoluntMatch — Tu talento tiene un lugar donde hacer match')
+@section('title', 'VMatch — Tu talento tiene un lugar donde hacer match')
 
 @push('styles')
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -104,7 +104,7 @@
                 <em>su causa.</em>
             </h2>
             <p>
-                VoluntMatch convierte tus ganas de ayudar en experiencias que transforman comunidades y también tu futuro.
+                VMatch convierte tus ganas de ayudar en experiencias que transforman comunidades y también tu futuro.
             </p>
         </div>
         <div class="steps-grid">
