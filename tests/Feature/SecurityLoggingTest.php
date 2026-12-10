@@ -19,7 +19,7 @@ class SecurityLoggingTest extends TestCase
         config(['logging.channels.security' => [
             'driver' => 'single', 'path' => $path, 'formatter' => JsonFormatter::class,
         ]]);
-        Log::purge('security');
+        Log::forgetChannel('security');
 
         try {
             $this->post('/logear', ['email' => 'persona@example.com', 'password' => 'clave-privada'])->assertRedirect();
@@ -41,7 +41,7 @@ class SecurityLoggingTest extends TestCase
             $this->assertStringNotContainsString('persona@example.com', $contents);
             $this->assertStringNotContainsString('secreto', $contents);
         } finally {
-            Log::purge('security');
+            Log::forgetChannel('security');
             @unlink($path);
         }
     }
