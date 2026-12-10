@@ -4,6 +4,7 @@ use App\Http\Middleware\AuthenticateApiClient;
 use App\Http\Middleware\EnsureDemoMode;
 use App\Http\Middleware\EnsureNotBlocked;
 use App\Http\Middleware\EnsureRole;
+use App\Http\Middleware\LogSecurityResponses;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
 use Illuminate\Foundation\Configuration\Middleware;
@@ -17,6 +18,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        $middleware->append(LogSecurityResponses::class);
         $middleware->alias([
             'role' => EnsureRole::class,
             'api.client' => AuthenticateApiClient::class,

@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Http\Controllers\Panel\VoluntarioPanelController;
 use App\Models\User;
 use App\Support\Peru;
+use App\Support\SecurityLogger;
 use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -195,10 +196,14 @@ class AuthController extends Controller
         $cuenta = User::where('email', $credenciales['email'])->first();
 
         if ($cuenta?->email === User::DEMO_ADMIN_EMAIL && ! config('app.demo_mode')) {
+            SecurityLogger::record('login_failed', $request, ['reason' => 'demo_disabled']);
+
             return back()->with('error', 'El correo electrónico o la contraseña son incorrectos.');
         }
 
         if ($cuenta && $cuenta->estaBloqueado()) {
+            SecurityLogger::record('login_failed', $request, ['reason' => 'account_blocked']);
+
             return back()->with('error', 'Tu cuenta está suspendida. Escríbenos desde la página de contacto para revisar tu caso.');
         }
 
@@ -208,6 +213,8 @@ class AuthController extends Controller
 
             return redirect()->route('home');
         }
+
+        SecurityLogger::record('login_failed', $request, ['reason' => 'invalid_credentials']);
 
         return back()->with('error', 'El correo electrónico o la contraseña son incorrectos.');
     }
