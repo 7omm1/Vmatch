@@ -7,6 +7,7 @@ use App\Models\ApiClient;
 use App\Models\AuditLog;
 use App\Models\Reporte;
 use App\Models\User;
+use App\Support\SecurityLogger;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -129,6 +130,14 @@ class UsuarioController extends Controller
 
             AuditLog::registrar('usuario.rol', $user, "{$anterior} → {$datos['role']}");
         });
+
+        if ($anterior !== $datos['role']) {
+            SecurityLogger::record('role_changed', $request, [
+                'target_user_id' => $user->id,
+                'old_role' => $anterior,
+                'new_role' => $datos['role'],
+            ]);
+        }
 
         return back()->with('status', "Rol actualizado a {$user->rolLegible()}.");
     }
