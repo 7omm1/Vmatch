@@ -1,5 +1,5 @@
 <header class="site-header">
-    <a class="brand" href="{{ route('index') }}" aria-label="VoluntMatch, inicio">
+    <a class="brand" href="{{ route('index') }}" aria-label="VMatch, inicio">
         <span class="brand-mark">
             <span></span>
             <span></span>

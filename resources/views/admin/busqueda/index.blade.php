@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Búsqueda — VoluntMatch')
+@section('title', 'Búsqueda — VMatch')
 @section('panel-seccion', 'BÚSQUEDA')
 @section('panel-titulo', $q !== '' ? 'Resultados para «'.$q.'»' : 'Búsqueda global.')
 

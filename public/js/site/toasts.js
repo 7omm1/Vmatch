@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Toasts de aviso (showToast es global)
+ * VMatch — Toasts de aviso (showToast es global)
  */
 /* ============================================================
    TOASTS

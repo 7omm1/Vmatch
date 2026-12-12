@@ -39,7 +39,7 @@ class NotificationDriver implements IntegrationDriver
 
         $user = $context['user'] ?? null;
         $recipient = $payload['recipient'] ?? $user;
-        $title = trim((string) ($payload['title'] ?? 'Notificación de VoluntMatch'));
+        $title = trim((string) ($payload['title'] ?? 'Notificación de VMatch'));
         $body = trim((string) ($payload['body'] ?? ''));
         $url = $payload['url'] ?? null;
 

@@ -27,7 +27,7 @@
             @guest
                 <a href="{{ route('registro-organizacion') }}" data-ngo-modal-open>Soy una ONG</a>
             @endguest
-            <a href="{{ route('index') }}#nosotros">Sobre VoluntMatch</a>
+            <a href="{{ route('index') }}#nosotros">Sobre VMatch</a>
         </div>
         <div class="footer-designers">
             <b>DISEÑADO CON PROPÓSITO POR</b>
@@ -40,7 +40,7 @@
         </div>
     </div>
     <div class="footer-bottom">
-        <span>© 2025 VoluntMatch. Hecho para conectar.</span>
+        <span>© 2025 VMatch. Hecho para conectar.</span>
         <div>
             <a href="{{ route('privacidad') }}">Privacidad</a>
             <a href="#">Términos</a>

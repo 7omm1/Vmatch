@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Oportunidades de la ONG: filtros, buscador y duplicar
+ * VMatch — Oportunidades de la ONG: filtros, buscador y duplicar
  */
 /* ============================================================
    DASHBOARD — oportunidades (ONG): filtros, buscador, duplicar

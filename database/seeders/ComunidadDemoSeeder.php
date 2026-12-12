@@ -117,7 +117,7 @@ class ComunidadDemoSeeder extends Seeder
                     'region' => $region,
                     'city' => $ciudad,
                     'dni' => null,
-                    'university' => 'Instituto Demo VoluntMatch',
+                    'university' => 'Instituto Demo VMatch',
                     'career' => $carrera,
                     'cycle' => $ciclo,
                     'availability' => $disponibilidad,

@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Verificación de ONG — VoluntMatch')
+@section('title', 'Verificación de ONG — VMatch')
 @section('panel-seccion', 'ORGANIZACIONES')
 @section('panel-titulo', 'Verificación de organizaciones.')
 

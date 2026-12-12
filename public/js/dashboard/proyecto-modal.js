@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Ficha de proyecto: modal del panel de la ONG
+ * VMatch — Ficha de proyecto: modal del panel de la ONG
  */
 /* ============================================================
    DASHBOARD — ficha de proyecto (modal de la ONG)

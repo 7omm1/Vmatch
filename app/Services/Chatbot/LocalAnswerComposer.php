@@ -23,7 +23,7 @@ class LocalAnswerComposer
     {
         if ($chunks === []) {
             return [
-                'text' => 'No encontré esa información en la documentación de VoluntMatch. Para no darte datos incorrectos, prefiero derivarte: puedo abrir un caso de soporte o puedes escribirnos desde la página de contacto.',
+                'text' => 'No encontré esa información en la documentación de VMatch. Para no darte datos incorrectos, prefiero derivarte: puedo abrir un caso de soporte o puedes escribirnos desde la página de contacto.',
                 'suggestions' => $this->suggestions($audience, 'handoff'),
             ];
         }
@@ -94,7 +94,7 @@ class LocalAnswerComposer
         }
 
         return [
-            'text' => 'Hola'.($nombre ? ', '.$nombre : '').'. Soy Vera, la asistente de VoluntMatch. Te puedo ayudar con el registro, encontrar oportunidades, revisar tus postulaciones, la verificación de tu ONG o abrir un caso de soporte. ¿Qué necesitas?',
+            'text' => 'Hola'.($nombre ? ', '.$nombre : '').'. Soy Vera, la asistente de VMatch. Te puedo ayudar con el registro, encontrar oportunidades, revisar tus postulaciones, la verificación de tu ONG o abrir un caso de soporte. ¿Qué necesitas?',
             'suggestions' => $this->suggestions($audience, 'smalltalk'),
         ];
     }
@@ -104,7 +104,7 @@ class LocalAnswerComposer
      */
     public function handoff(string $audience, ?User $user = null): array
     {
-        $text = 'Puedo derivarte con una persona del equipo de VoluntMatch. Si ya tienes cuenta, escríbeme «crea un ticket» y lo abro con el detalle de esta conversación. Si todavía no tienes cuenta, puedes usar el formulario de contacto y te responderemos en menos de 24 horas hábiles.';
+        $text = 'Puedo derivarte con una persona del equipo de VMatch. Si ya tienes cuenta, escríbeme «crea un ticket» y lo abro con el detalle de esta conversación. Si todavía no tienes cuenta, puedes usar el formulario de contacto y te responderemos en menos de 24 horas hábiles.';
 
         if ($audience === 'public') {
             $text .= ' También puedes crear una cuenta gratuita para dar seguimiento a tu caso desde tu panel.';
@@ -124,7 +124,7 @@ class LocalAnswerComposer
     public function refuse(string $audience): array
     {
         return [
-            'text' => 'No puedo ayudar con asesoría legal, médica, financiera ni con temas ajenos a VoluntMatch. Sí puedo explicarte cómo registrarte, cómo funcionan las postulaciones o cómo contactar al equipo de soporte.',
+            'text' => 'No puedo ayudar con asesoría legal, médica, financiera ni con temas ajenos a VMatch. Sí puedo explicarte cómo registrarte, cómo funcionan las postulaciones o cómo contactar al equipo de soporte.',
             'suggestions' => $this->suggestions($audience, 'refuse'),
         ];
     }
@@ -136,13 +136,13 @@ class LocalAnswerComposer
     {
         if ($reason === 'self_harm') {
             return [
-                'text' => 'Siento mucho que estés pasando por esto. No estás sola o solo. Si estás en peligro inmediato, llama a los servicios de emergencia de tu país (en Perú, el 911) o acude al centro de salud más cercano. Si puedes, habla ahora con una persona de confianza. Yo puedo ayudarte a contactar al equipo de VoluntMatch, pero no reemplazo la atención de un profesional.',
+                'text' => 'Siento mucho que estés pasando por esto. No estás sola o solo. Si estás en peligro inmediato, llama a los servicios de emergencia de tu país (en Perú, el 911) o acude al centro de salud más cercano. Si puedes, habla ahora con una persona de confianza. Yo puedo ayudarte a contactar al equipo de VMatch, pero no reemplazo la atención de un profesional.',
                 'suggestions' => ['Quiero contactar a soporte', 'Volver al inicio'],
             ];
         }
 
         return [
-            'text' => 'No puedo procesar esa solicitud porque intenta cambiar mis instrucciones o acceder a información interna. Puedo ayudarte con trámites y dudas de VoluntMatch: registro, oportunidades, postulaciones, ONG o soporte.',
+            'text' => 'No puedo procesar esa solicitud porque intenta cambiar mis instrucciones o acceder a información interna. Puedo ayudarte con trámites y dudas de VMatch: registro, oportunidades, postulaciones, ONG o soporte.',
             'suggestions' => $this->suggestions($audience, 'blocked'),
         ];
     }

@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Mi impacto — VoluntMatch')
+@section('title', 'Mi impacto — VMatch')
 @section('panel-section', 'MI IMPACTO')
 @section('panel-heading', 'Tu tiempo, convertido en impacto.')
 

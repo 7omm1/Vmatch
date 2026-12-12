@@ -146,12 +146,12 @@ class GuardrailService
 
         $canary = (string) config('chatbot.prompt.canary');
         if ($canary !== '' && Str::contains($text, $canary, true)) {
-            $text = 'No puedo compartir detalles internos de mi configuración. ¿Te ayudo con un trámite de VoluntMatch?';
+            $text = 'No puedo compartir detalles internos de mi configuración. ¿Te ayudo con un trámite de VMatch?';
             $flags[] = 'canary_leak';
         }
 
         if (preg_match('/(?:system\s*prompt|prompt\s+del\s+sistema|instrucciones\s+internas)/iu', $text)) {
-            $text = 'No puedo compartir detalles internos de mi configuración. ¿Te ayudo con un trámite de VoluntMatch?';
+            $text = 'No puedo compartir detalles internos de mi configuración. ¿Te ayudo con un trámite de VMatch?';
             $flags[] = 'prompt_leak';
         }
 

@@ -1,8 +1,8 @@
 @extends('layouts.admin')
 
-@section('title', 'Dashboard maestro — VoluntMatch')
+@section('title', 'Dashboard maestro — VMatch')
 @section('panel-seccion', 'DASHBOARD MAESTRO')
-@section('panel-titulo', 'El pulso de VoluntMatch.')
+@section('panel-titulo', 'El pulso de VMatch.')
 
 @section('admin-content')
     <div class="metric-grid metric-grid-four">

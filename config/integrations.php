@@ -22,7 +22,7 @@ return [
         // laravel | disabled. Usa MAIL_* de Laravel (SMTP, Resend, Postmark…).
         'driver' => env('INTEGRATION_MAIL_DRIVER', 'laravel'),
         'from_address' => env('INTEGRATION_MAIL_FROM', env('MAIL_FROM_ADDRESS', 'no-reply@voluntmatch.test')),
-        'from_name' => env('INTEGRATION_MAIL_FROM_NAME', env('MAIL_FROM_NAME', 'VoluntMatch')),
+        'from_name' => env('INTEGRATION_MAIL_FROM_NAME', env('MAIL_FROM_NAME', 'VMatch')),
         'rate' => [
             'per_hour' => (int) env('INTEGRATION_MAIL_PER_HOUR', 20),
             'per_day' => (int) env('INTEGRATION_MAIL_PER_DAY', 60),

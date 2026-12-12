@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Ventana de registro de ONG
+ * VMatch — Ventana de registro de ONG
  *
  * Cualquier enlace o botón con [data-ngo-modal-open] abre el formulario
  * sobre la página actual. Si JavaScript no está disponible, el enlace

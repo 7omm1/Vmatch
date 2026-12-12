@@ -75,7 +75,7 @@ class LocalToolHandler
             return [
                 'ok' => true,
                 'summary' => $query === ''
-                    ? 'Ahora mismo no hay oportunidades publicadas. Puedes revisar el catálogo completo en VoluntMatch.'
+                    ? 'Ahora mismo no hay oportunidades publicadas. Puedes revisar el catálogo completo en VMatch.'
                     : 'No encontré oportunidades que coincidan con esa búsqueda. Prueba con una causa o habilidad distinta.',
                 'data' => ['total' => 0, 'items' => []],
                 'links' => [
@@ -162,7 +162,7 @@ class LocalToolHandler
         return [
             'ok' => true,
             'summary' => sprintf(
-                'VoluntMatch tiene %d oportunidades publicadas, %d organizaciones verificadas y %d estudiantes voluntarios. Se han registrado %d postulaciones.',
+                'VMatch tiene %d oportunidades publicadas, %d organizaciones verificadas y %d estudiantes voluntarios. Se han registrado %d postulaciones.',
                 $data['oportunidades_publicadas'],
                 $data['organizaciones_verificadas'],
                 $data['voluntarios'],
@@ -518,7 +518,7 @@ class LocalToolHandler
         }
 
         return $this->integrations->notify($user, [
-            'title' => Str::limit((string) ($args['titulo'] ?? 'Aviso de VoluntMatch'), 120, ''),
+            'title' => Str::limit((string) ($args['titulo'] ?? 'Aviso de VMatch'), 120, ''),
             'body' => Str::limit((string) ($args['mensaje'] ?? ''), 1000, ''),
             'url' => route('notificaciones'),
             'level' => 'info',

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'ONGs en Cusco — VoluntMatch')
+@section('title', 'ONGs en Cusco — VMatch')
 
 @push('styles')
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"

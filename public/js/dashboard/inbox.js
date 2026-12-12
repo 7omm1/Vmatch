@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Match Inbox de la ONG: etapas y notas internas
+ * VMatch — Match Inbox de la ONG: etapas y notas internas
  * persistidas en la base de datos.
  */
 /* ============================================================

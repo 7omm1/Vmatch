@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Integraciones — VoluntMatch')
+@section('title', 'Integraciones — VMatch')
 @section('panel-seccion', 'INTEGRACIONES')
 @section('panel-titulo', 'El asistente conectado a tus sistemas.')
 

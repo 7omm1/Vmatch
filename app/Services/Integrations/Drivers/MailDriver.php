@@ -35,7 +35,7 @@ class MailDriver implements IntegrationDriver
         }
 
         $to = (string) ($payload['to'] ?? '');
-        $subject = (string) ($payload['subject'] ?? 'Mensaje de VoluntMatch');
+        $subject = (string) ($payload['subject'] ?? 'Mensaje de VMatch');
         $body = (string) ($payload['body'] ?? '');
 
         if (! filter_var($to, FILTER_VALIDATE_EMAIL) || $body === '') {
@@ -43,7 +43,7 @@ class MailDriver implements IntegrationDriver
         }
 
         $from = (string) config('integrations.mail.from_address', config('mail.from.address'));
-        $fromName = (string) config('integrations.mail.from_name', config('mail.from.name', 'VoluntMatch'));
+        $fromName = (string) config('integrations.mail.from_name', config('mail.from.name', 'VMatch'));
 
         try {
             Mail::raw($body, function ($message) use ($to, $subject, $from, $fromName) {

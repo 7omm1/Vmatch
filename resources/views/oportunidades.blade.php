@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Oportunidades — VoluntMatch')
+@section('title', 'Oportunidades — VMatch')
 
 @section('content')
     <div class="page-panel">

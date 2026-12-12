@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Oportunidades — VoluntMatch')
+@section('title', 'Oportunidades — VMatch')
 @section('panel-seccion', 'OPORTUNIDADES')
 @section('panel-titulo', 'Curaduría del catálogo.')
 

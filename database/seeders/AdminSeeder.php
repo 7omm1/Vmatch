@@ -7,7 +7,7 @@ use Illuminate\Database\Seeder;
 use Illuminate\Support\Str;
 
 /**
- * Crea (o actualiza) la cuenta administradora del ecosistema VoluntMatch.
+ * Crea (o actualiza) la cuenta administradora del ecosistema VMatch.
  *
  * La cuenta pública solo se crea en modo demo. Para la cuenta normal,
  * si ADMIN_PASSWORD está vacía, genera una clave y la muestra por consola.
@@ -39,7 +39,7 @@ class AdminSeeder extends Seeder
         User::updateOrCreate(
             ['email' => $email],
             [
-                'name' => 'Administración VoluntMatch',
+                'name' => 'Administración VMatch',
                 'password' => $password, // el cast 'hashed' la cifra automaticamente
                 'role' => 'admin',
             ],

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Notificaciones — VoluntMatch')
+@section('title', 'Notificaciones — VMatch')
 
 @section('main')
     <section class="section-shell" style="padding-top:clamp(120px, 14vw, 180px)">

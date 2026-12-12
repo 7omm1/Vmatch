@@ -41,7 +41,7 @@ class IntegrationsTestCommand extends Command
         }
 
         $result = match ($channel) {
-            'mail' => $gateway->sendMail($admin, (string) $admin->email, 'Prueba de correo de VoluntMatch', 'Entrega de prueba desde la consola.'),
+            'mail' => $gateway->sendMail($admin, (string) $admin->email, 'Prueba de correo de VMatch', 'Entrega de prueba desde la consola.'),
             'calendar' => $gateway->createCalendarEvent($admin, [
                 'title' => 'Prueba de calendario',
                 'description' => 'Evento de prueba desde la consola.',

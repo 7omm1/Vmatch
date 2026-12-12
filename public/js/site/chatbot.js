@@ -1,5 +1,5 @@
 /**
- * VoluntMatch — Asistente virtual.
+ * VMatch — Asistente virtual.
  *
  * Widget sin dependencias. La seguridad real vive en el servidor: aquí solo
  * se pinta texto plano (nunca HTML del modelo), se validan URLs internas y
@@ -107,7 +107,7 @@
         panel.hidden = false;
         root.classList.add('is-open');
         toggle.setAttribute('aria-expanded', 'true');
-        toggle.setAttribute('aria-label', 'Cerrar asistente de VoluntMatch');
+        toggle.setAttribute('aria-label', 'Cerrar asistente de VMatch');
         input.focus({ preventScroll: true });
 
         if (!state.historyLoaded) {
@@ -120,7 +120,7 @@
         panel.hidden = true;
         root.classList.remove('is-open');
         toggle.setAttribute('aria-expanded', 'false');
-        toggle.setAttribute('aria-label', 'Abrir asistente de VoluntMatch');
+        toggle.setAttribute('aria-label', 'Abrir asistente de VMatch');
 
         if (state.lastFocus && typeof state.lastFocus.focus === 'function') {
             state.lastFocus.focus({ preventScroll: true });

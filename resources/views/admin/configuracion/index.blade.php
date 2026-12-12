@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Configuración — VoluntMatch')
+@section('title', 'Configuración — VMatch')
 @section('panel-seccion', 'CONFIGURACIÓN')
 @section('panel-titulo', 'Reglas de la plataforma.')
 

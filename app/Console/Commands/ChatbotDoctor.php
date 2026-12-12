@@ -73,7 +73,7 @@ class ChatbotDoctor extends Command
             $this->info('Probando embeddings…');
 
             try {
-                $vectors = $llm->embed('prueba de conexión de VoluntMatch');
+                $vectors = $llm->embed('prueba de conexión de VMatch');
 
                 if ($vectors === [] || ! is_array($vectors[0] ?? null)) {
                     $this->warn('El proveedor no devolvió vectores. Revisa CHATBOT_EMBEDDING_MODEL o desactiva CHATBOT_RAG_EMBEDDINGS.');

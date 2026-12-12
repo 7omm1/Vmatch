@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Brillo del cursor
+ * VMatch — Brillo del cursor
  */
 /* ============================================================
    BRILLO DEL CURSOR

@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Chats: hilos, plantillas de respuesta, agendar
+ * VMatch — Chats: hilos, plantillas de respuesta, agendar
  reunión y archivos compartidos
  */
 /* ============================================================
@@ -48,7 +48,7 @@ if (messagesPanel) {
     const scheduleButtons = messagesPanel.querySelectorAll('[data-schedule]');
     if (scheduleButtons.length) {
         const volunteerName = messagesPanel.querySelector('.chat-panel header b')?.textContent ?? 'el voluntario';
-        const projectName = messagesPanel.querySelector('.chat-context h3')?.textContent ?? 'Proyecto VoluntMatch';
+        const projectName = messagesPanel.querySelector('.chat-context h3')?.textContent ?? 'Proyecto VMatch';
 
         /* Siguiente jueves 17:00 (30 min de duración) */
         const nextMeeting = () => {
@@ -73,7 +73,7 @@ if (messagesPanel) {
                 const params = new URLSearchParams({
                     action: 'TEMPLATE',
                     text: `Entrevista · ${projectName}`,
-                    details: `Reunión con ${volunteerName} coordinada desde VoluntMatch.`,
+                    details: `Reunión con ${volunteerName} coordinada desde VMatch.`,
                     dates: `${calendarStamp(start)}/${calendarStamp(end)}`,
                 });
                 window.open(`https://calendar.google.com/calendar/render?${params}`, '_blank', 'noopener');

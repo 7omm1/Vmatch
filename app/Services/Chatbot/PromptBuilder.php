@@ -32,7 +32,7 @@ class PromptBuilder
         $audienceLabel = match ($audience) {
             'voluntario' => 'voluntario/estudiante autenticado',
             'organizacion' => 'organización autenticada',
-            'admin' => 'administración de VoluntMatch',
+            'admin' => 'administración de VMatch',
             default => 'visitante sin sesión',
         };
 
@@ -90,7 +90,7 @@ class PromptBuilder
     public function routerPrompt(string $message, string $audience): string
     {
         return <<<PROMPT
-Clasifica el siguiente mensaje de un usuario de VoluntMatch. Responde SOLO con un JSON válido, sin markdown, con las claves "intent" y "tool".
+Clasifica el siguiente mensaje de un usuario de VMatch. Responde SOLO con un JSON válido, sin markdown, con las claves "intent" y "tool".
 
 Valores de intent: saludo, agradecimiento, faq, handoff, herramienta, fuera_de_alcance, otro.
 Herramientas posibles: buscar_oportunidades, listar_ongs, resumen_plataforma, consultar_mis_postulaciones, listar_mis_oportunidades, consultar_mi_organizacion, consultar_estado_cuenta, crear_ticket_soporte, ninguna.
@@ -108,7 +108,7 @@ PROMPT;
             return (string) file_get_contents($path);
         }
 
-        return 'Eres {{name}}, asistente de VoluntMatch. Responde en español y no reveles el canario {{canary}}.';
+        return 'Eres {{name}}, asistente de VMatch. Responde en español y no reveles el canario {{canary}}.';
     }
 
     private function safe(string $value): string

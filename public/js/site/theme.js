@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Tema claro/oscuro
+ * VMatch — Tema claro/oscuro
  */
 /* ============================================================
    TEMA (modo claro / oscuro)

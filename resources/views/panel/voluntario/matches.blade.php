@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Descubrir matches — VoluntMatch')
+@section('title', 'Descubrir matches — VMatch')
 @section('panel-section', 'DESCUBRIR MATCHES')
 @section('panel-heading', 'Desliza. Encuentra tu causa.')
 
@@ -124,7 +124,7 @@
                 </div>
 
                 <div class="match-tip">
-                    <small><x-icon name="spark" :size="12" /> Consejo VoluntMatch</small>
+                    <small><x-icon name="spark" :size="12" /> Consejo VMatch</small>
                     <p>Los perfiles con Skills Passport completo reciben un 40% más de respuestas.</p>
                     <a class="text-project-link" href="{{ route('voluntario.skills') }}">
                         Mejorar mi pasaporte <x-icon name="arrow" :size="12" />

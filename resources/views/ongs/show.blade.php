@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $ong->nombre.' — ONG en '.($ong->ciudad ?: 'Cusco').' | VoluntMatch')
+@section('title', $ong->nombre.' — ONG en '.($ong->ciudad ?: 'Cusco').' | VMatch')
 
 @push('styles')
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
@@ -34,7 +34,7 @@
                     <x-icon name="clock" :size="16" />
                     <span>
                         Esta ficha aún es privada porque está pendiente de verificación. Solo tú y el equipo
-                        de VoluntMatch pueden verla.
+                        de VMatch pueden verla.
                     </span>
                 </div>
             @endif
@@ -224,7 +224,7 @@
                     </div>
                     <div>
                         <dt>Estado</dt>
-                        <dd>{{ $ong->verificada ? 'Verificada por VoluntMatch' : 'En revisión' }}</dd>
+                        <dd>{{ $ong->verificada ? 'Verificada por VMatch' : 'En revisión' }}</dd>
                     </div>
                 </dl>
             </div>

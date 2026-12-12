@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Mi resumen — VoluntMatch')
+@section('title', 'Mi resumen — VMatch')
 @section('panel-section', 'MI RESUMEN')
 @section('panel-heading')
     Hola, {{ explode(' ', trim($user->name))[0] }}.

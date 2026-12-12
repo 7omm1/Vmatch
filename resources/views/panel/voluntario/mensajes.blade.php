@@ -1,6 +1,6 @@
 @extends('layouts.panel')
 
-@section('title', 'Mensajes — VoluntMatch')
+@section('title', 'Mensajes — VMatch')
 @section('panel-section', 'MENSAJES')
 @section('panel-heading', 'Habla con las ONG.')
 

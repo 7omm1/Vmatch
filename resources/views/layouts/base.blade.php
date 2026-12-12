@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'VoluntMatch — Tu talento tiene un lugar donde hacer match')</title>
+    <title>@yield('title', 'VMatch — Tu talento tiene un lugar donde hacer match')</title>
     <script>
         try {
             var storedTheme = localStorage.getItem('voluntmatch-theme');

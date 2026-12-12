@@ -1,6 +1,6 @@
 @extends('layouts.base')
 
-@section('title', 'Registro de estudiante — VoluntMatch')
+@section('title', 'Registro de estudiante — VMatch')
 
 @php
     $camposOpcionales = ['dni', 'phone', 'region', 'city', 'university', 'career', 'cycle', 'availability', 'interests'];
@@ -95,7 +95,7 @@
 
                         <label class="check-row check-terms">
                             <input type="checkbox" name="terms" value="1" required @checked(old('terms')) />
-                            <span>Acepto los <a href="{{ route('privacidad') }}">términos y la política de privacidad</a> de VoluntMatch.</span>
+                            <span>Acepto los <a href="{{ route('privacidad') }}">términos y la política de privacidad</a> de VMatch.</span>
                         </label>
 
                         <button class="jelly-button wide" type="button" data-step-next>

@@ -1,5 +1,5 @@
 /*
- * VoluntMatch — Navegación fluida del espacio del estudiante.
+ * VMatch — Navegación fluida del espacio del estudiante.
  *
  * Las secciones del panel son páginas reales con URL propia. Este
  * script intercepta los enlaces del menú lateral, trae la siguiente

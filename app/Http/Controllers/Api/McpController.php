@@ -11,7 +11,7 @@ use Illuminate\Support\Str;
 use Throwable;
 
 /**
- * Servidor MCP de VoluntMatch (Streamable HTTP, JSON-RPC 2.0).
+ * Servidor MCP de VMatch (Streamable HTTP, JSON-RPC 2.0).
  *
  * Expone las herramientas locales ya autorizadas para el rol del token,
  * con los mismos guardrails y confirmaciones que usa el widget. No actúa
@@ -69,7 +69,7 @@ class McpController extends Controller
                 'name' => (string) config('api.mcp.server_name', 'voluntmatch'),
                 'version' => (string) config('api.mcp.server_version', '1.0.0'),
             ],
-            'instructions' => 'Herramientas de VoluntMatch para consultar oportunidades, cuentas y abrir acciones. Las escrituras devuelven un token de confirmación de un solo uso; confírmalo con la herramienta confirmar_accion.',
+            'instructions' => 'Herramientas de VMatch para consultar oportunidades, cuentas y abrir acciones. Las escrituras devuelven un token de confirmación de un solo uso; confírmalo con la herramienta confirmar_accion.',
         ])->header('Mcp-Session-Id', (string) Str::uuid());
     }
 
