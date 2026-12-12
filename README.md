@@ -1,8 +1,8 @@
-# VoluntMatch-Cusco
+# VMatch-Cusco
 
-VoluntMatch-Cusco conecta a estudiantes que quieren hacer voluntariado con organizaciones que buscan ayuda para sus proyectos. Las ONG publican oportunidades y revisan candidaturas. Los voluntarios exploran el catálogo, postulan y siguen sus postulaciones desde su panel.
+VMatch-Cusco conecta a estudiantes que quieren hacer voluntariado con organizaciones que buscan ayuda para sus proyectos. Las ONG publican oportunidades y revisan candidaturas. Los voluntarios exploran el catálogo, postulan y siguen sus postulaciones desde su panel.
 
-> Propuesta personal de rediseño de VoluntMatch, desarrollada desde cero. El proyecto original fue un trabajo grupal universitario.
+> Propuesta personal de rediseño de VMatch, desarrollada desde cero. El proyecto original fue un trabajo grupal universitario.
 
 ## Funcionalidades
 
@@ -16,13 +16,6 @@ VoluntMatch-Cusco conecta a estudiantes que quieren hacer voluntariado con organ
 
 Las postulaciones y los flujos de moderación se guardan en la base de datos. Los chats de los paneles muestran conversaciones de ejemplo.
 
-## Capturas
-
-<!-- CAPTURA: portada. Inserta aquí una imagen de la página principal. -->
-<!-- CAPTURA: voluntariado. Inserta aquí una imagen del panel de voluntariado. -->
-<!-- CAPTURA: ONG. Inserta aquí una imagen del panel de organizaciones. -->
-<!-- CAPTURA: administración. Inserta aquí una imagen del panel de administración. -->
-
 ## Tecnologías
 
 - Laravel 13, PHP 8.4.1 o posterior y Composer 2.
@@ -32,11 +25,8 @@ Las postulaciones y los flujos de moderación se guardan en la base de datos. Lo
 
 ## Instalación local
 
-1. Instala PHP con `pdo_sqlite` y `sqlite3` habilitados para usar el flujo SQLite. Instala también Composer 2.
-2. Clona el repositorio. Sustituye `URL_DEL_REPOSITORIO` por la URL de clonación que muestra GitHub.
-
    ```bash
-   git clone URL_DEL_REPOSITORIO voluntmatch-cusco
+   git clone https://github.com/7omm1/Vmatch voluntmatch-cusco
    cd voluntmatch-cusco
    composer install --no-interaction
    cp .env.example .env
@@ -58,6 +48,8 @@ Las postulaciones y los flujos de moderación se guardan en la base de datos. Lo
 Para MySQL, crea una base vacía, habilita `pdo_mysql` y configura `DB_CONNECTION=mysql`, `DB_HOST`, `DB_PORT`, `DB_DATABASE`, `DB_USERNAME` y `DB_PASSWORD` antes de migrar. Las pruebas automatizadas siguen usando SQLite en memoria.
 
 ## Cuentas demo
+
+**Acceso a la demo:** [https://vmatch-demo.up.railway.app/](https://vmatch-demo.up.railway.app/)
 
 Con `APP_DEMO_MODE=true`, el sembrado crea datos ficticios y habilita el acceso a los tres paneles. La demo es de solo lectura. El registro, las escrituras, el asistente interactivo y la API están deshabilitados.
 
@@ -220,7 +212,7 @@ Ejemplo de configuración en un cliente MCP:
 }
 ```
 
-> Para conectar el asistente **hacia** servidores MCP de terceros (Gmail, HubSpot, Google Calendar, Zendesk…) se usa `CHATBOT_MCP_SERVERS` con allowlist por servidor. La API y el servidor MCP de VoluntMatch son la dirección inversa: otros agentes consumen nuestras herramientas.
+> Para conectar el asistente **hacia** servidores MCP de terceros (Gmail, HubSpot, Google Calendar, Zendesk…) se usa `CHATBOT_MCP_SERVERS` con allowlist por servidor. La API y el servidor MCP de VMatch son la dirección inversa: otros agentes consumen nuestras herramientas.
 
 
 ### Endpoints del asistente
